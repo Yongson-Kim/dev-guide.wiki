@@ -19,3 +19,10 @@
 * [테이블 관리](https://github.com/Yongson-Kim/sisERP-Standards/tree/2aebe4a43fcf09907dbc864d28a5aded0338e24a/table.md)
 * [SQL 작성](siserp/sql.md)  
 * [PL/SQL 작성](siserp/plsql.md)
+
+## [.NET 코딩 가이드](codereview/)
+
+* [레이아웃 규칙](codereview/layout.md)  
+* [명명 규칙](codereview/naming-rule.md)  
+* [변수 선언](codereview/variables.md)  
+* [주석](codereview/comments.md)  
